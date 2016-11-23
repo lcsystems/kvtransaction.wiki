@@ -1,1 +1,1 @@
-# Release Notes - Beta 1
+# Release Notes - 1.0 Beta 1
